@@ -3,27 +3,27 @@ type: chronicle-hook
 repo: Dmgedgoodz/TOAA
 path: Chronicle/_last.md
 anchor_date: 2026-06-16
-day: 174
-date: 2026-12-06
-title: "Chapter 174: Day 174 — Downriver"
-updated: 2026-12-06T19:30:00-08:00
-note: Hook reset by the 2026-12-06 restoration. Days 86–174 were rewritten onto the original storyline. See Chronicle/STORY_BIBLE.md.
+day: 175
+date: 2026-12-07
+title: "Chapter 175: Day 175 — Open Water"
+updated: 2026-12-07T16:45:00-08:00
 ---
 
 # Last hook (read STORY_BIBLE.md first, then this; overwrite after each new entry)
 
-**Next entry:** Day 175, date 2026-12-07. File `175-2026-12-07_<slug>.md`.
+**Next entry:** Day 176, date 2026-12-08. File `176-2026-12-08_<slug>.md`.
 
-**Where the last chapter ended (Day 174, "Downriver"):**
-At dawn the ferry THE STAIR left the river city's embankment and headed downriver toward the estuary and the sea. On board: Elara (left wing broken and strapped; Ines has banned flying before the solstice), Brine at the wheel, Teodor in the bow in his doorman's jacket with his ears turned north, and Quire on the cabin roof with the radio, starting a new notebook ("Day one. Downriver."). Sel swims beside the hull. Mira gave Elara a painted river stone, the fox song in colours. Ward stays behind to lead the colony ("Lobby secure"). Pell keeps the count and the east teams. Dace holds the city's edges. The colony rang the counter-beat as the boat left.
+**Where the last chapter ended (Day 175, "Open Water"):**
+THE STAIR cleared the estuary mouth in mid-afternoon on the hundred-and-third day and entered open water, heading north along the coast. Brine is at the wheel with salt in her gills. Elara sits on deck with her left wing still strapped (Ines's ban holds). Teodor stands in the bow in his doorman's jacket, tracking the blue pulse from the north (stronger by a third). Quire is on the cabin roof with the radio; Tess in London confirmed the target is an old coastal radar uplink ~300 km north and that Elias is walking again. Sel returned to the estuary. Four silent dark craft matched their course at a kilometre's distance until dusk. Home still strikes the counter-beat. Solstice deadline remains 2026-12-21 (Day 189): 14 days left after this night.
 
 **Open threads (pick at least one and move it forward):**
-1. The voyage north along the coast to the uplink, an old radar station about 300 km away. The solstice deadline is 2026-12-21 (Day 189): 15 days from Day 174.
-2. The blue light breathing on the northern clouds: São Paulo's rhythm coming down through the uplink. Teodor hears it as millions of hearts in time.
-3. Elara's broken wing, and her temptation to fly anyway.
-4. The colours under Quire's skin since her time inside the wall. Ines thinks they may fade.
-5. Radio contact with Elias (burned, recovering, with Tess relaying), Hana (Seoul, burned hands, with Doyun), and Lira (Chicago, lost a hand).
-6. At home: Ward leading, Ines stabilising the half-locked, Mira speaking to patients in colours, Pell's east teams on alert in case São Paulo's rhythm grows strong enough to lock people.
-7. THE ARCHITECT, patient, says "it will be gentle". Its next move against the expedition is unknown.
+1. The voyage north to the coastal uplink (old radar station ~300 km). THE STAIR is now in open water with four unidentified craft shadowing it.
+2. The blue light / São Paulo rhythm on the northern clouds, growing stronger as they travel; Teodor hears millions of hearts in time.
+3. Elara's broken left wing (strapped, Ines forbids flight before solstice); temptation to loosen the strap under strain.
+4. Colours still moving under Quire's skin from her time inside the wall.
+5. Radio contact with Elias/Tess (London), Hana/Doyun (Seoul), and home (Ward, Pell, Mira, Ines).
+6. At home: Ward leads the colony, Ines works on stabilisation, Mira speaks in colours, Pell runs east teams, Dace holds the edges. Counter-beat continues.
+7. THE ARCHITECT's next move against the expedition (the four craft may be its eyes or more).
+8. Fourteen days to the solstice orbital broadcast.
 
-**Do not reboot Day 1.** Day N = (date − 2026-06-16) + 1. Banned loop phrases are listed in STORY_BIBLE.md.
+**Do not reboot Day 1.** Day N = (date − 2026-06-16) + 1. Banned phrases are listed in STORY_BIBLE.md.
